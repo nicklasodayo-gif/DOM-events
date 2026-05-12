@@ -6,4 +6,4 @@ document.getElementsByClassName("DOM_header")[0] .innerHTML = "<h4>html in javas
 
 //using textcontent
 
-document.getElementById("new").textContent = "my DOM is working";
+document.getElementById("new") .textContent = "my DOM is working";
